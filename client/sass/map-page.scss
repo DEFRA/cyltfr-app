@@ -54,7 +54,7 @@ body {
   height: 100%;
   margin: 0;
   display: grid;
-  grid-template-columns: 5fr 320px;
+  grid-template-columns: 320px 5fr;
   justify-content: end;
   justify-items: end;
   flex-basis: 100%;
@@ -95,6 +95,11 @@ body {
     clear: right;
     z-index: 11;
     position: relative;
+  }
+
+  #map-key {
+    grid-column: 1;
+    grid-row: 1;
   }
 
   #copyright-text {
