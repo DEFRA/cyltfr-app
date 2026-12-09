@@ -153,6 +153,18 @@ $gov-font: "HelveticaNeue", "Helvetica Neue", "Arial", "Helvetica", sans-serif;
     align-items: flex-end;
     position: absolute;
     right: 0;
+
+    @media screen and (min-width: $desktop-width) {
+      align-items: flex-start;
+      left: 0;
+      right: auto;
+    }
+  }
+
+  #exit-map {
+    @media screen and (min-width: $desktop-width) {
+      float: right;
+    }
   }
 
   #defra-map-controls {
