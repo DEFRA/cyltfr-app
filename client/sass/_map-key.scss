@@ -41,6 +41,12 @@ $gov-font: "HelveticaNeue", "Helvetica Neue", "Arial", "Helvetica", sans-serif;
 
   @media screen and (min-width: $desktop-width) {
     display: block !important;
+
+    #mapKeyLabel,
+    .defra-map-key__content {
+      box-sizing: border-box;
+      width: 320px;
+    }
   }
 }
 
