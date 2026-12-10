@@ -150,20 +150,22 @@ $gov-font: "HelveticaNeue", "Helvetica Neue", "Arial", "Helvetica", sans-serif;
   #technical-map-options {
     display: flex;
     flex-direction: column;
-    align-items: flex-end;
+    align-items: flex-start;
     position: absolute;
-    right: 0;
+    left: 0;
 
-    @media screen and (min-width: $desktop-width) {
-      align-items: flex-start;
-      left: 0;
-      right: auto;
+    @media screen and (max-width: $tablet-width) {
+      align-items: flex-end;
+      left: auto;
+      right: 0;
     }
   }
 
   #exit-map {
-    @media screen and (min-width: $desktop-width) {
-      float: right;
+    float: right;
+
+    @media screen and (max-width: $tablet-width) {
+      float: left;
     }
   }
 
